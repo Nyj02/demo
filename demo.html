@@ -1,0 +1,28 @@
+<!DOCTYPE html> <!--基本用法-->
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!--1.导入vue的脚本文件-->
+    <script src="https://unpkg.com/vue@3"></script>
+</head>
+<body>
+
+     <!--2.声明要被Vue所控制的dom区域-->
+    <div id="app">
+        {{message}}
+    </div>
+
+     <!--3.创建vue的实例对象-->
+    <script>
+        Vue.createApp({
+            data() {
+                return{
+                    message:'hello Vue!'
+                }
+            }
+        }).mount('#app')
+    </script>
+</body>
+</html>
